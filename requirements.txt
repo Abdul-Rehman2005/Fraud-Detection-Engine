@@ -1,0 +1,39 @@
+﻿# ── Web API & Dashboard ───────────────────────────────────────────────────────
+fastapi==0.115.14
+uvicorn==0.34.3
+pydantic==2.11.10
+streamlit==1.61.1
+httpx==0.28.1
+
+# ── Data Science Core ─────────────────────────────────────────────────────────
+# Pinned to versions with prebuilt cp312 wheels on Windows
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.7.2
+scipy==1.18.0
+xgboost==2.1.4
+lightgbm==4.7.0
+
+# ── Class Imbalance / SMOTE ───────────────────────────────────────────────────
+imbalanced-learn==0.14.1
+
+# ── Plotting / Visualization ──────────────────────────────────────────────────
+matplotlib==3.9.4
+seaborn==0.13.2
+
+# ── Messaging / Streaming ─────────────────────────────────────────────────────
+kafka-python==3.0.10
+
+# ── Cache / Storage ───────────────────────────────────────────────────────────
+redis==5.0.8
+
+# ── HTTP Client & Config ──────────────────────────────────────────────────────
+requests==2.32.3
+python-dotenv==1.0.1
+
+# ── Notebooks ─────────────────────────────────────────────────────────────────
+jupyter==1.1.1
+notebook==7.4.4
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest==8.3.5

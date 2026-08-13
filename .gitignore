@@ -1,0 +1,45 @@
+﻿# ── Virtual Environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+
+# ── Python Bytecode ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Environment Variables ─────────────────────────────────────────────────────
+# Never commit credentials or local config
+.env
+
+# ── Jupyter Notebooks ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Large Raw Data Files ──────────────────────────────────────────────────────
+# Home Credit dataset CSVs — not owned by this project, do not commit
+data/*.csv
+data/*.zip
+
+# ── Model Artifact Binaries ───────────────────────────────────────────────────
+# XGBoost model binary is large; regenerate via the training notebook
+models_artifact/*.json
+# Keep metrics.json so model performance is documented in the repo
+!models_artifact/metrics.json
+
+# ── Test Cache ────────────────────────────────────────────────────────────────
+.pytest_cache/
+
+# ── OS-Specific Files ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs / Editors ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+
+# ── Distribution / Build ─────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
